@@ -1,0 +1,91 @@
+create trip
+California Escape
+Seattle, USA
+United States
+San Francisco, San Jose
+2027-01-10
+2027-01-13
+2
+1800
+Vacation
+A four-day sightseeing trip
+add flight
+Example Air
+EX 101
+Seattle Airport
+San Francisco Airport
+2027-01-10 08:00
+2027-01-10 10:00
+Economy
+
+180
+Carry-on included
+EXAMPLE-FLIGHT-001
+add transportation
+Airport shuttle
+Example Shuttle
+San Francisco Airport
+Downtown San Francisco
+2027-01-10 10:30
+2027-01-10 11:15
+1
+45
+One shuttle for two travelers
+
+add hotel
+Example Bay Hotel
+Downtown San Francisco
+2027-01-10 15:00
+2027-01-13 11:00
+Double room
+1
+125
+Breakfast included
+EXAMPLE-HOTEL-001
+add activity
+City walking tour
+Example Tours
+San Francisco waterfront
+2027-01-11 09:00
+2027-01-11 11:00
+
+25
+Meet at the waterfront
+
+add transportation
+Train
+Example Rail
+San Francisco
+San Jose
+2027-01-12 08:00
+2027-01-12 09:30
+2
+18
+Two train tickets
+
+add activity
+Museum visit
+Example Museum
+San Jose
+2027-01-12 10:00
+2027-01-12 12:00
+2
+20
+Museum tickets for two
+
+add flight
+Example Air
+EX 102
+San Francisco Airport
+Seattle Airport
+2027-01-13 18:00
+2027-01-13 20:00
+Economy
+2
+150
+Return flight
+
+show itinerary
+show budget
+check conflicts
+exit

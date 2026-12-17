@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "next_trip_id": 2,
+  "next_booking_id": 8,
+  "trips": [
+    {
+      "id": 1,
+      "name": "California Escape",
+      "origin": "Seattle, USA",
+      "country": "United States",
+      "destination": "San Francisco, San Jose",
+      "purpose": "Vacation",
+      "notes": "A four-day sightseeing trip",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-13",
+      "travelers": 2,
+      "budget_cents": 180000,
+      "bookings": [
+        {
+          "id": 1,
+          "category": "Flight",
+          "name": "EX 101",
+          "provider": "Example Air",
+          "from": "Seattle Airport",
+          "to": "San Francisco Airport",
+          "start": "2027-01-10 08:00",
+          "end": "2027-01-10 10:00",
+          "unit_cents": 18000,
+          "quantity": 2,
+          "detail": "Cabin: Economy | Carry-on included",
+          "status": "Confirmed",
+          "reference": "EXAMPLE-FLIGHT-001"
+        },
+        {
+          "id": 2,
+          "category": "Transportation",
+          "name": "Airport shuttle",
+          "provider": "Example Shuttle",
+          "from": "San Francisco Airport",
+          "to": "Downtown San Francisco",
+          "start": "2027-01-10 10:30",
+          "end": "2027-01-10 11:15",
+          "unit_cents": 4500,
+          "quantity": 1,
+          "detail": "One shuttle for two travelers",
+          "status": "Planned"
+        },
+        {
+          "id": 3,
+          "category": "Hotel",
+          "name": "Example Bay Hotel",
+          "provider": "Example Bay Hotel",
+          "from": "Downtown San Francisco",
+          "to": "",
+          "start": "2027-01-10 15:00",
+          "end": "2027-01-13 11:00",
+          "unit_cents": 12500,
+          "quantity": 1,
+          "detail": "Room type: Double room | Breakfast included",
+          "status": "Confirmed",
+          "reference": "EXAMPLE-HOTEL-001"
+        },
+        {
+          "id": 4,
+          "category": "Activity",
+          "name": "City walking tour",
+          "provider": "Example Tours",
+          "from": "San Francisco waterfront",
+          "to": "",
+          "start": "2027-01-11 09:00",
+          "end": "2027-01-11 11:00",
+          "unit_cents": 2500,
+          "quantity": 2,
+          "detail": "Meet at the waterfront",
+          "status": "Planned"
+        },
+        {
+          "id": 5,
+          "category": "Transportation",
+          "name": "Train",
+          "provider": "Example Rail",
+          "from": "San Francisco",
+          "to": "San Jose",
+          "start": "2027-01-12 08:00",
+          "end": "2027-01-12 09:30",
+          "unit_cents": 1800,
+          "quantity": 2,
+          "detail": "Two train tickets",
+          "status": "Planned"
+        },
+        {
+          "id": 6,
+          "category": "Activity",
+          "name": "Museum visit",
+          "provider": "Example Museum",
+          "from": "San Jose",
+          "to": "",
+          "start": "2027-01-12 10:00",
+          "end": "2027-01-12 12:00",
+          "unit_cents": 2000,
+          "quantity": 2,
+          "detail": "Museum tickets for two",
+          "status": "Planned"
+        },
+        {
+          "id": 7,
+          "category": "Flight",
+          "name": "EX 102",
+          "provider": "Example Air",
+          "from": "San Francisco Airport",
+          "to": "Seattle Airport",
+          "start": "2027-01-13 18:00",
+          "end": "2027-01-13 20:00",
+          "unit_cents": 15000,
+          "quantity": 2,
+          "detail": "Cabin: Economy | Return flight",
+          "status": "Planned"
+        }
+      ]
+    }
+  ]
+}

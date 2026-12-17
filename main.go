@@ -34,7 +34,7 @@ func main() {
 		os.Exit(1)
 	}
 	c := Console{scanner: bufio.NewScanner(os.Stdin), planner: planner, path: path}
-	fmt.Println("------------------------------------------------------------")
+	fmt.Println("============================================================")
 	fmt.Println("                      JOURNEY PLANNER")
 	fmt.Println("          Flights | Hotels | Transportation | Activities")
 	fmt.Println("============================================================")

@@ -1,0 +1,198 @@
+============================================================
+                      JOURNEY PLANNER
+          Flights | Hotels | Transportation | Activities
+============================================================
+0 saved trip(s). Type 'help' to see commands.
+Create your first trip with 'create trip'.
+Offline planning only. Prices are USD; use one shared trip clock.
+
+planner>
+--- CREATE A NEW TRIP ---
+Trip name: Starting city / country: Destination country (or countries): Destination cities (comma-separated): Start date (YYYY-MM-DD): End date (YYYY-MM-DD): Number of travelers: Total group budget in USD: $Purpose (vacation, business, family, etc.; optional): Trip notes (optional):
+SUCCESS! Trip #1 created. You are now inside California Escape.
+
+California Escape [Trip #1]
+Origin: Seattle, USA | Country: United States
+Destinations: San Francisco, San Jose
+Dates: 2027-01-10 to 2027-01-13 (4 days) | Travelers: 2
+Purpose: Vacation
+Notes: A four-day sightseeing trip
+Budget: $1800.00 USD
+Use 'add flight', 'add hotel', 'add transportation', or 'add activity'.
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD FLIGHT TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Airline: Flight number (e.g. JL 12): Departure city / airport: Arrival city / airport: Departure (YYYY-MM-DD HH:MM): Arrival (YYYY-MM-DD HH:MM): Cabin class (optional): Passenger count [default 2]: Price per passenger in USD: $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#1 [Flight] EX 101 | Confirmed | $360.00
+   2027-01-10 08:00 to 2027-01-10 10:00 | Seattle Airport -> San Francisco Airport | Provider: Example Air
+   2 ticket(s) x $180.00
+   Cabin: Economy | Carry-on included
+   Reference: EXAMPLE-FLIGHT-001
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD TRANSPORTATION TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Transportation type (train, taxi, rental car, etc.): Transportation provider: Pickup / departure location: Drop-off / arrival location: Start (YYYY-MM-DD HH:MM): End (YYYY-MM-DD HH:MM): Number of tickets, vehicles or paid units [default 1]: Price per unit for the whole service in USD: $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#2 [Transportation] Airport shuttle | Planned | $45.00
+   2027-01-10 10:30 to 2027-01-10 11:15 | San Francisco Airport -> Downtown San Francisco | Provider: Example Shuttle
+   1 paid unit(s) x $45.00
+   One shuttle for two travelers
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD HOTEL TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Hotel name: Hotel city / address: Check-in (YYYY-MM-DD HH:MM): Check-out (YYYY-MM-DD HH:MM): Room type (e.g. double, suite): Number of rooms [default 1]: Price per room per night in USD: $Hotel cost: $375.00 (1 room(s) x 3 night(s) x $125.00)
+Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#3 [Hotel] Example Bay Hotel | Confirmed | $375.00
+   2027-01-10 15:00 to 2027-01-13 11:00 | Downtown San Francisco | Provider: Example Bay Hotel
+   1 room(s) x 3 night(s) x $125.00
+   Room type: Double room | Breakfast included
+   Reference: EXAMPLE-HOTEL-001
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD ACTIVITY TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Activity name: Tour operator / venue (optional): Activity location: Starts (YYYY-MM-DD HH:MM): Ends (YYYY-MM-DD HH:MM): Participants [default 2]: Cost per participant in USD (0 for free): $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#4 [Activity] City walking tour | Planned | $50.00
+   2027-01-11 09:00 to 2027-01-11 11:00 | San Francisco waterfront | Provider: Example Tours
+   2 ticket(s) x $25.00
+   Meet at the waterfront
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD TRANSPORTATION TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Transportation type (train, taxi, rental car, etc.): Transportation provider: Pickup / departure location: Drop-off / arrival location: Start (YYYY-MM-DD HH:MM): End (YYYY-MM-DD HH:MM): Number of tickets, vehicles or paid units [default 1]: Price per unit for the whole service in USD: $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#5 [Transportation] Train | Planned | $36.00
+   2027-01-12 08:00 to 2027-01-12 09:30 | San Francisco -> San Jose | Provider: Example Rail
+   2 paid unit(s) x $18.00
+   Two train tickets
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD ACTIVITY TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Activity name: Tour operator / venue (optional): Activity location: Starts (YYYY-MM-DD HH:MM): Ends (YYYY-MM-DD HH:MM): Participants [default 2]: Cost per participant in USD (0 for free): $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#6 [Activity] Museum visit | Planned | $40.00
+   2027-01-12 10:00 to 2027-01-12 12:00 | San Jose | Provider: Example Museum
+   2 ticket(s) x $20.00
+   Museum tickets for two
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+--- ADD FLIGHT TO California Escape ---
+Trip dates: 2027-01-10 to 2027-01-13
+Airline: Flight number (e.g. JL 12): Departure city / airport: Arrival city / airport: Departure (YYYY-MM-DD HH:MM): Arrival (YYYY-MM-DD HH:MM): Cabin class (optional): Passenger count [default 2]: Price per passenger in USD: $Additional notes (optional): Existing booking reference (optional; blank if only planning):
+SUCCESS! Booking added to California Escape
+#7 [Flight] EX 102 | Planned | $300.00
+   2027-01-13 18:00 to 2027-01-13 20:00 | San Francisco Airport -> Seattle Airport | Provider: Example Air
+   2 ticket(s) x $150.00
+   Cabin: Economy | Return flight
+Saved to examples/sample_trips.json
+
+trip[1:California Escape]>
+============================================================
+                  COMPLETE TRIP ITINERARY
+============================================================
+
+California Escape [Trip #1]
+Origin: Seattle, USA | Country: United States
+Destinations: San Francisco, San Jose
+Dates: 2027-01-10 to 2027-01-13 (4 days) | Travelers: 2
+Purpose: Vacation
+Notes: A four-day sightseeing trip
+Budget: $1800.00 USD
+
+DAY 1 - Sunday, 2027-01-10
+------------------------------------------------------------
+  08:00  Flight              EX 101 (#1)
+         Seattle Airport -> San Francisco Airport | Example Air | Confirmed
+         Ends: 2027-01-10 10:00 | Total: $360.00
+         Cabin: Economy | Carry-on included
+         Reference: EXAMPLE-FLIGHT-001
+  10:30  Transportation      Airport shuttle (#2)
+         San Francisco Airport -> Downtown San Francisco | Example Shuttle | Planned
+         Ends: 2027-01-10 11:15 | Total: $45.00
+         One shuttle for two travelers
+  15:00  Hotel check-in      Example Bay Hotel (#3)
+         Downtown San Francisco | Example Bay Hotel | Confirmed
+         Ends: 2027-01-13 11:00 | Total: $375.00
+         Room type: Double room | Breakfast included
+         Reference: EXAMPLE-HOTEL-001
+  Overnight: Example Bay Hotel (1 room(s))
+
+DAY 2 - Monday, 2027-01-11
+------------------------------------------------------------
+  09:00  Activity            City walking tour (#4)
+         San Francisco waterfront | Example Tours | Planned
+         Ends: 2027-01-11 11:00 | Total: $50.00
+         Meet at the waterfront
+  Overnight: Example Bay Hotel (1 room(s))
+
+DAY 3 - Tuesday, 2027-01-12
+------------------------------------------------------------
+  08:00  Transportation      Train (#5)
+         San Francisco -> San Jose | Example Rail | Planned
+         Ends: 2027-01-12 09:30 | Total: $36.00
+         Two train tickets
+  10:00  Activity            Museum visit (#6)
+         San Jose | Example Museum | Planned
+         Ends: 2027-01-12 12:00 | Total: $40.00
+         Museum tickets for two
+  Overnight: Example Bay Hotel (1 room(s))
+
+DAY 4 - Wednesday, 2027-01-13
+------------------------------------------------------------
+  11:00  Hotel check-out     Example Bay Hotel (#3)
+         Downtown San Francisco | Example Bay Hotel | Confirmed
+  18:00  Flight              EX 102 (#7)
+         San Francisco Airport -> Seattle Airport | Example Air | Planned
+         Ends: 2027-01-13 20:00 | Total: $300.00
+         Cabin: Economy | Return flight
+
+BUDGET SUMMARY (USD)
+------------------------------------------------------------
+  Flight                    $660.00
+  Hotel                     $375.00
+  Transportation             $81.00
+  Activity                   $90.00
+  Estimated total          $1206.00
+  Marked confirmed          $735.00
+  Trip budget              $1800.00
+  Average per traveler      $603.00
+  Remaining: $594.00
+
+SCHEDULE CHECK
+  No overlapping timed bookings found.
+
+Note: cancelled bookings are excluded. Times use one shared trip clock.
+
+trip[1:California Escape]>
+BUDGET SUMMARY (USD)
+------------------------------------------------------------
+  Flight                    $660.00
+  Hotel                     $375.00
+  Transportation             $81.00
+  Activity                   $90.00
+  Estimated total          $1206.00
+  Marked confirmed          $735.00
+  Trip budget              $1800.00
+  Average per traveler      $603.00
+  Remaining: $594.00
+
+trip[1:California Escape]>
+SCHEDULE CHECK
+  No overlapping timed bookings found.
+
+trip[1:California Escape]> Goodbye! Safe travels.
